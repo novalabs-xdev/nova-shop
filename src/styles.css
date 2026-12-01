@@ -1,3 +1,13 @@
-/* You can add global styles to this file, and also import other style files */
+/* 1. Importation des polices Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+AR+Guides&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 
+/* 2. Importation de Tailwind CSS v4 */
 @import 'tailwindcss';
+
+/* 3. Configuration du thème v4 */
+@theme {
+  /* Définition de nouvelles familles de polices */
+  --font-playwrite: "Playwrite AR Guides", cursive;
+  --font-space-mono: "Space Mono", monospace;
+}
+

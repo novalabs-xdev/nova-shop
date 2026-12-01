@@ -1,0 +1,5 @@
+<div class="grid grid-cols-4 w-4/5 mx-auto">
+  @for (produit of produits(); track produit.id) {
+    <app-card [produit]="produit"/>
+  }
+</div>
