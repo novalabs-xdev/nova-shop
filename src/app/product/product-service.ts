@@ -1,7 +1,7 @@
 import { Service } from '@angular/core';
 import { ProductModel } from './product-model';
 
-// D : Dependancy Injection (IoC)
+// D : Dependency Injection (IoC)
 @Service()
 export class ProductService {
     

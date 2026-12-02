@@ -1,4 +1,8 @@
-<div class="p-5 w-full mx-auto">
-  <!-- Conteneur de la carte -->
-  <app-list-cards [produits] = "reponseApi.produits"/>
-</div>
+<main class="max-w-6xl mx-auto px-6 py-10">
+  <header class="mb-8 flex items-baseline justify-between border-b border-neutral-200 pb-4">
+    <h1 class="text-2xl font-semibold tracking-tight text-neutral-900">Nova Shop</h1>
+    <span class="text-sm text-neutral-500">{{ produits().length }} produits</span>
+  </header>
+
+  <app-list-cards [produits]="produits()" />
+</main>

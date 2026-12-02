@@ -1,5 +1,9 @@
-<div class="grid grid-cols-4 w-4/5 mx-auto">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
   @for (produit of produits(); track produit.id) {
-    <app-card [produit]="produit"/>
+    <app-card [produit]="produit" />
+  } @empty {
+    <p class="col-span-full text-center text-sm text-neutral-500 py-12">
+      Aucun produit disponible.
+    </p>
   }
 </div>
